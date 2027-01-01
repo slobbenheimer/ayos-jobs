@@ -1,5 +1,20 @@
 # Ayos Jobs version history
 
+## 2.1.0 (2027-01-01)
+
+### Free
+
+- Pro features carry a Pro label and open superfragile.web.app.
+- Install this app from the More screen.
+- Loading animation: a glass that cracks and mends, in the app's own color.
+- Leftover Pro code removed. This edition holds only free features.
+- Printed slips show a small “by Superfragile” mark.
+
+### Pro
+
+- Everything in Free 2.1.0.
+- Printed documents carry no Superfragile mark.
+
 ## 2.0.0 (2027-01-01)
 
 ### Free
